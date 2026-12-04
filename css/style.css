@@ -1,0 +1,1302 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.clr {
+    clear: both;
+}
+
+/* start of first section(home-page) */
+.home {
+    width: 100%;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.home .container {
+    width: 100%;
+    margin: 0;
+    text-align: left;
+    position: relative;
+}
+
+.home-nav {
+    width: 80%;
+    height: 60px;
+    margin: auto;
+    padding-bottom: 15px;
+    position: relative;
+    overflow: hidden;
+    margin: auto;
+}
+
+.logo {
+    width: 30%;
+    float: left;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+.nav-content {
+    padding: 15px 0px;
+}
+
+.links {
+    width: 53%;
+    float: left;
+    text-align: center;
+}
+
+.links ul {
+    list-style: none;
+}
+
+.links ul li {
+    float: left;
+    margin-left: 23px;
+}
+
+.links ul li a {
+    text-decoration: none;
+    color: #212529;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: Arial, sans-serif;
+    padding-inline: 4px;
+    float: left;
+}
+
+.links ul li:first-child a {
+    color: #C92A66;
+}
+
+.home-icons {
+    width: 20%;
+    float: right;
+    position: absolute;
+    right: 20px;
+}
+
+.home-icons i {
+    font-size: 23px;
+    color: #111111;
+    margin-left: 10px;
+    cursor: pointer;
+    padding-inline: 5px;
+
+}
+
+.home-icons span {
+    font-size: 14px;
+    color: #111111;
+}
+
+.home-icons .colored {
+    color: #C92A66;
+    font-weight: 600;
+}
+
+.home-body {
+    width: 100%;
+    height: 580px;
+    padding-bottom: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-body img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.home-body h3 {
+    position: absolute;
+    top: 200px;
+    left: 9%;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+    color: #111;
+}
+
+.home-body h1 {
+    position: absolute;
+    top: 238px;
+    left: 9%;
+    width: 550px;
+    font-size: 52px;
+    line-height: 1.25;
+    font-weight: 500;
+    color: #111;
+    text-align: left;
+}
+
+.home-body button {
+    position: absolute;
+    top: 400px;
+    left: 9%;
+    width: 171px;
+    height: 54px;
+    background-color: #C92A66;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* end of first section(home-page) */
+/* start of second section */
+.second {
+    width: 100%;
+    height: 180px;
+    position: relative;
+    top: -50px;
+}
+
+.second .container {
+    width: 82%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.Items {
+    width: 100%;
+}
+
+.Item {
+    width: 25%;
+    float: left;
+    padding: 0;
+}
+
+.Item-icons {
+    width: 20%;
+    color: #c92a66;
+    float: left;
+    font-size: 40px;
+    padding-top: 5px;
+    text-align: left;
+}
+
+.Item-p {
+    width: 75%;
+    float: right;
+    text-align: left;
+}
+
+.Item-p h2 {
+    font-size: 24px;
+    color: #111111;
+    margin: 0 0 12px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.Item-p p {
+    text-align: left;
+    color: #444444;
+    line-height: 1.8;
+    margin: 0;
+    font-family: "Quicksand", sans-serif;
+}
+
+.clr {
+    clear: both;
+}
+
+/* end of second section */
+/* start of third section */
+.third {
+    width: 100%;
+}
+
+.third .container {
+    width: 82%;
+    margin: auto;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.categories {
+    width: 100%;
+}
+
+.cat-1,
+.cat-2,
+.cat-3,
+.cat-4 {
+    width: 23.5%;
+    height: 397px;
+    float: left;
+    margin-right: 2%;
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.cat-4 {
+    margin-right: 0;
+}
+
+.categories img {
+    width: 100%;
+    height: 100%;
+}
+
+.third .layer {
+    width: 90%;
+    height: 18%;
+    line-height: 25px;
+    background-color: white;
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.third .layer h3 {
+    font-size: 24px;
+    color: #111111;
+    font-family: "Libre Baskerville", serif;
+}
+
+.third .layer p {
+    font-size: 14px;
+    color: #444444;
+    font-family: "Quicksand", sans-serif;
+}
+
+/* end of third section */
+/* start of 4th section(about-us) */
+.about-us {
+    width: 100%;
+}
+
+.about-us .container {
+    width: 80%;
+    margin: auto;
+    padding-bottom: 0;
+    padding-top: 0;
+    padding-block: 25px;
+}
+
+.about-us-content {
+    width: 100%;
+}
+
+.about-us-head {
+    width: 40%;
+    line-height: 1.5;
+    float: left;
+    text-align: left;
+}
+
+.about-us-head h3 {
+    font-weight: 700;
+    color: #C92A66;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-family: "Quicksand", sans-serif;
+}
+
+.about-us-head h2 {
+    width: 550px;
+    text-align: left;
+    font-size: 42px;
+    color: #111111;
+    line-height: 1.25;
+    padding-right: 50px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.para {
+    width: 58%;
+    float: right;
+}
+
+.para p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444444;
+    text-align: left;
+    font-family: "Quicksand", sans-serif;
+}
+
+.about-us-body {
+    width: 100%;
+    height: 480px;
+    margin-top: 50px;
+    position: relative;
+    clear: both;
+}
+
+.about-us-body .img {
+    width: 58%;
+    height: 480px;
+    position: relative;
+    float: left;
+    margin: 25px 0;
+    z-index: 1;
+}
+
+.about-us-body .img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.img-layer {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    position: absolute;
+    top: 48%;
+    left: 48%;
+    background-color: #fff;
+    text-align: center;
+    font-size: 30px;
+}
+
+.img-layer i {
+    font-size: 30px;
+    color: #c92a66;
+}
+
+.about-us-body .Layer {
+    width: 48%;
+    height: 484px;
+    background-color: white;
+    position: absolute;
+    right: 0;
+    top: -50px;
+    padding: 90px 63px;
+    text-align: left;
+    z-index: 2;
+}
+
+.Layer h3 {
+    font-weight: 700;
+    color: #C92A66;
+    text-transform: uppercase;
+    font-family: "Quicksand", sans-serif;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+
+}
+
+.Layer h2 {
+    font-size: 38px;
+    color: #111;
+    line-height: 1.4;
+    margin-bottom: 26px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.Layer P {
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 30px;
+    color: #444;
+    margin: 0 0 15px;
+    font-family: "Quicksand", sans-serif;
+}
+
+.Layer button {
+    font-size: 15px;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: #c92a66;
+    padding: 14px 30px 12px;
+    border-radius: 50px;
+    border: #c92a66;
+}
+
+.clr {
+    clear: both;
+}
+
+
+/* end of 4th section(about-us) */
+/* start of 5th section (our flowers) */
+.our-flower {
+    width: 100%;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    text-align: center;
+    padding-block: 60px;
+}
+
+.our-flower-head h4 {
+    font-weight: 700;
+    color: #C92A66;
+    text-transform: uppercase;
+    font-family: "Quicksand", sans-serif;
+}
+
+.our-flower-head h2 {
+    font-size: 42px;
+    color: #111111;
+    padding-block: 10px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.our-flower-btn {
+    padding-bottom: 20px;
+    padding-block: 20px;
+}
+
+.our-flower-btn a {
+    text-decoration: none;
+    color: #111111;
+    margin-right: 15px;
+    padding: 3px 10px;
+    cursor: pointer;
+    font-family: "Quicksand", sans-serif;
+}
+
+.our-flower-btn .active {
+    border: 2px solid #F45D96;
+    padding: 6px;
+}
+
+.items .item {
+    float: left;
+    width: 18%;
+    margin: 1%;
+    overflow: hidden;
+}
+
+.item-img {
+    width: 100%;
+    height: 344px;
+    position: relative;
+    overflow: hidden;
+}
+
+.item-img img {
+    width: 100%;
+    height: 100%;
+}
+
+.badge {
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 3px 6px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-family: "Quicksand", sans-serif;
+}
+
+.item-icon {
+    position: absolute;
+    width: 100%;
+    bottom: -50px;
+    transition: 0.4s;
+}
+
+.item:hover .item-icon {
+    bottom: 15px;
+}
+
+.item-icon i {
+    width: 37px;
+    height: 37px;
+    background-color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 14px;
+    line-height: 37px;
+    margin-inline: 4px;
+    cursor: pointer;
+    transition: all 0.4s;
+}
+
+.item-icon i:hover {
+    color: white;
+    transform: rotate(360deg);
+    background-color: #c92a66;
+}
+
+.item-price {
+    position: relative;
+    height: 22px;
+}
+
+.price,
+.add-cart {
+    font-size: 14px;
+    font-weight: 700;
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 0;
+    transition: 0.4s;
+    font-family: "Quicksand", sans-serif;
+}
+
+.price {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.add-cart {
+    opacity: 0;
+    transform: translateX(-100%);
+    text-transform: uppercase;
+    color: #c92a66;
+}
+
+.item:hover .price {
+    transform: translateX(-100%);
+    opacity: 0;
+}
+
+.item:hover .add-cart {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.last {
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #111111;
+    font-family: "Quicksand", sans-serif;
+}
+
+/* end of 5th section (our flowers) */
+/* start of 6th section (customer-flower) */
+.customer-fiower {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../IMGS/call-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.cus-img::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right,
+            rgba(45, 0, 22, 0.85),
+            rgba(45, 0, 22, 0.35),
+            rgba(45, 0, 22, 0.05));
+}
+
+.customer-flower .container {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.cus-content {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.cus-img {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.cus-img img {
+    width: 100%;
+    height: 520px;
+    display: block;
+    object-fit: cover;
+}
+
+.cus-body {
+    width: 30%;
+    height: auto;
+    text-align: left;
+    position: absolute;
+    top: 70px;
+    left: 9%;
+    padding-block: 30px;
+    z-index: 2;
+}
+
+.cus-body h4 {
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    font-family: "Quicksand", sans-serif;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.cus-body h2 {
+    font-size: 60px;
+    color: #fff;
+    line-height: 1.4;
+    letter-spacing: 3px;
+    margin-bottom: 42px;
+    font-family: "Comforter Brush", cursive;
+}
+
+.cus-btn button {
+    display: inline-block;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: #c92a66;
+    border-radius: 50px;
+    border: none;
+    padding: 14px 14px;
+    cursor: pointer;
+    margin-inline: 8px;
+    padding-inline: 30px;
+    font-family: "Quicksand", sans-serif;
+}
+
+.cus-btn button:last-child {
+    background-color: white;
+    color: #d62968;
+}
+
+/* end of 6th section (customer-flower) */
+/* start of 7th section(latest-posts) */
+.latest {
+    width: 100%;
+    height: auto;
+    padding: 90px 0 90px;
+}
+
+.clr {
+    clear: both;
+}
+
+.latest .container {
+    width: 81%;
+    height: auto;
+    margin: auto;
+    padding: 0;
+}
+
+.latest-content {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.latest-head {
+    width: 100%;
+    height: 105px;
+    position: relative;
+    margin-bottom: 30px;
+    padding: 0;
+    text-align: left;
+}
+
+.latest-head h4 {
+    font-weight: 700;
+    color: #C92A66;
+    text-transform: uppercase;
+    font-family: "Quicksand", sans-serif;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+    padding: 0;
+}
+
+.latest-head h2 {
+    font-size: 42px;
+    color: #111111;
+    line-height: 1.4;
+    font-family: "Libre Baskerville", serif;
+}
+
+.latest-head button {
+    background: transparent;
+    color: #111;
+    border: 2px solid #f45d96;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 30px 12px;
+    border-radius: 50px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+}
+
+.latest-body {
+    width: 100%;
+    height: 500px;
+}
+
+.latest-items {
+    width: 100%;
+    height: 100%;
+}
+
+.latest-item {
+    width: 32%;
+    height: 495px;
+    float: left;
+    position: relative;
+    margin-right: 2%;
+    padding: 0 0 20px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.10);
+}
+
+.latest-item:nth-of-type(3) {
+    margin-right: 0;
+}
+
+.latest-item img {
+    width: 100%;
+    height: 264px;
+    display: block;
+}
+
+.latest-item-layer {
+    width: 100%;
+    height: 25px;
+    position: absolute;
+    top: 255px;
+    left: 0;
+    text-align: center;
+}
+
+.latest-item-layer span {
+    color: #fff;
+    background: #111;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-family: "Quicksand", sans-serif;
+    padding: 4px 10px 2px;
+    display: inline-block;
+    transition: all, .3s;
+}
+
+.latest-item:hover .latest-item-layer span {
+    background-color: #C92A66;
+    cursor: pointer;
+}
+
+.latest-item .lbody {
+    width: 88%;
+    text-align: center;
+    margin: auto;
+}
+
+.latest-item h3 {
+    margin: 32px 15px 15px;
+    line-height: 1.2;
+}
+
+.latest-item h3 a {
+    font-size: 24px;
+    color: #111111;
+    text-decoration: none;
+    font-family: "Libre Baskerville", serif;
+    transition: all, .3s;
+}
+
+.latest-item:hover h3 a {
+    text-decoration: underline;
+}
+
+.latest-item .lbody {
+    width: 83%;
+    text-align: center;
+    margin: auto;
+    padding: 0;
+}
+
+.latest-item .lbody p {
+    color: #444444;
+    font-family: "Quicksand", sans-serif;
+    padding-bottom: 10px;
+    line-height: 1.5;
+}
+
+.latest-item .lbody p:last-child {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666666;
+    font-family: "Quicksand", sans-serif;
+    margin-top: 10px;
+}
+
+/* end of 7th section(latest-posts) */
+/* start of 8th section(thanks img) */
+.thanks {
+    width: 100%;
+    height: 460px;
+    background-color: #f8f5fa;
+    position: relative;
+    overflow: hidden;
+}
+
+.th-container {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    padding: 0;
+    position: relative;
+}
+
+.th-content {
+    width: 48%;
+    height: 100%;
+    margin: auto;
+    padding: 90px 0 0;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.th-quote {
+    width: 100%;
+    height: 65px;
+    margin: 0 0 15px;
+    padding: 0;
+    color: #f45d96;
+    font-size: 43px;
+}
+
+.th-text {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.th-text p {
+    color: #444444;
+    font-family: "Libre Baskerville", serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.th-author {
+    width: 100%;
+    height: auto;
+    margin: 22px auto 0;
+}
+
+.th-author h3 {
+    color: #111111;
+    font-family: "Libre Baskerville", serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+
+}
+
+.th-author p {
+    color: #666666;
+    font-family: "Quicksand", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.th-dots {
+    width: 100%;
+    height: 15px;
+    margin: 10px auto 0;
+    padding: 0;
+    text-align: center;
+}
+
+.th-dots span {
+    width: 9px;
+    height: 9px;
+    display: inline-block;
+    border-radius: 50%;
+    background-color: #d6d6d6;
+    margin: 0 3px;
+}
+
+.th-dots span.active {
+    background-color: #899d95;
+}
+
+.th-prev,
+.th-next {
+    width: 52px;
+    height: 52px;
+    position: absolute;
+    top: 47%;
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+    color: #666;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 3;
+}
+
+.th-prev {
+    left: 12%;
+
+}
+
+.th-next {
+    right: 12%;
+}
+
+.thanks::before {
+    content: "";
+    width: 480px;
+    height: 460px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: url("../IMGS/testimonial-left.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: left center;
+}
+
+.thanks::after {
+    content: "";
+    width: 480px;
+    height: 460px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-image: url("../IMGS/testimonial-right.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: right center;
+}
+
+/* end of 8th section(thanks img) */
+/* start of 9th section (insta) */
+.insta {
+    width: 100%;
+    height: 340px;
+    background-color: white;
+}
+
+.clr {
+    clear: both;
+}
+
+.insta-container {
+    width: 100%;
+    height: 100%;
+    margin: auto;
+}
+
+.insta-content {
+    width: 100%;
+    height: 100%;
+    margin-top: 8px;
+}
+
+.insta-item {
+    width: 19.5%;
+    height: 335px;
+    float: left;
+    position: relative;
+    margin-right: 0.5%;
+    overflow: hidden;
+}
+
+.insta-content .insta-item:last-child {
+    margin-right: 0;
+}
+
+.insta-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.insta-layer {
+    width: 90%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    padding: 20px 75px 20px;
+    text-align: center;
+    transition: all, .5s;
+    opacity: 0;
+    transform: translate(-50%, -50%);
+    background-color: white;
+}
+
+.insta-layer .icon {
+    width: 100%;
+    height: 35px;
+    font-size: 30px;
+    color: #c92a66;
+}
+
+.insta-layer .text {
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.insta-layer .text span {
+    color: #111111;
+    font-family: "Libre Baskerville", serif;
+    display: inline-block;
+    margin-right: 2px;
+}
+
+.insta-layer .text a {
+    color: #111111;
+    font-family: "Libre Baskerville", serif;
+    text-decoration: underline;
+    display: inline-block;
+}
+
+.insta-item:hover .insta-layer {
+    opacity: 1;
+}
+
+/* end of 9th section(insta) */
+/* start of 10th section (footer) */
+.footer {
+    width: 100%;
+    height: 350px;
+}
+
+.ft-container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+
+.ft-top {
+    width: 100%;
+    height: 115px;
+    padding: 25px 0 20px;
+    border-bottom: 1px solid #eeeeee;
+    position: relative;
+}
+
+.ft-logo {
+    width: 25%;
+    height: 70px;
+    float: left;
+}
+
+.ft-logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+.ft-discription {
+    width: 75%;
+    height: 70px;
+    float: left;
+
+}
+
+.ft-description p {
+    width: 75%;
+    color: #444444;
+    font-family: "Quicksand", sans-serif;
+    line-height: 1.8;
+}
+
+.ft-social {
+    width: 25%;
+    height: 70%;
+    float: right;
+    position: absolute;
+    top: 25px;
+    right: 0;
+    padding-top: 5px;
+}
+
+.ft-social a {
+    color: #111111;
+    margin-left: 18px;
+    text-decoration: none;
+}
+
+.ft-middle {
+    width: 100%;
+    height: 227px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.ft-links {
+    width: 34%;
+    height: 100%;
+    float: left;
+    padding: 40px 0;
+}
+
+.ft-company {
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+
+.ft-account {
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+
+.ft-company h3,
+.ft-account h3,
+.ft-newsletter h3,
+.ft-contact h3 {
+    color: #111111;
+    font-size: 24px;
+    font-family: "Libre Baskerville", serif;
+    margin-bottom: 20px;
+}
+
+.ft-company ul,
+.ft-account ul {
+    list-style: none;
+}
+
+.ft-company li,
+.ft-account li {
+    margin-bottom: 13px;
+}
+
+.ft-company a,
+.ft-account a {
+    color: #444444;
+    font-family: "Quicksand", sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.ft-newsletter {
+    width: 32%;
+    height: 100%;
+    float: left;
+    padding: 40px 4%;
+    border-left: 1px solid #eeeeee;
+    border-right: 1px solid #eeeeee;
+}
+
+.ft-newsletter p {
+    color: #444444;
+    font-family: "Quicksand", sans-serif;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.ft-form {
+    width: 100%;
+    height: 35px;
+    border-bottom: 2px solid #111111;
+}
+
+.ft-form input {
+    width: 55%;
+    height: 30px;
+    float: left;
+    border: none;
+    color: #666666;
+    font-family: "Quicksand", sans-serif;
+    font-size: 15px;
+}
+
+.ft-form button {
+    width: 45%;
+    height: 30px;
+    float: right;
+    border: none;
+    background-color: transparent;
+    color: #111111;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: "Quicksand", sans-serif;
+    cursor: pointer;
+}
+
+.ft-contact {
+    width: 34%;
+    height: 100%;
+    float: left;
+    padding: 40px 6%;
+}
+
+.ft-contact p {
+    color: #444444;
+    font-family: "Quicksand", sans-serif;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.ft-bottom {
+    width: 100%;
+    height: 60px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.ft-bottom p {
+    color: #111111;
+    font-family: "Quicksand", sans-serif;
+}
+
+.ft-bottom i {
+    color: #C92A66;
+}
+
+.ft-bottom a {
+    color: #C92A66;
+    text-decoration: none;
+}
+
+.clr {
+    clear: both;
+}
+
+/* end of 10th section (footer) */
